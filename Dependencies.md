@@ -1,4 +1,4 @@
-# Dependencies
+# Ignored dependency versions
 
 The following dependency versions require Java 17+ and are currently ignored until Instancio upgrades to Java 17.
 
