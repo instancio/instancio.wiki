@@ -5,6 +5,7 @@
 - [#1360 Bump org.hibernate.validator:hibernate-validator from 8.0.0.Final to 9.0.0.Final](https://github.com/instancio/instancio/pull/1360)
 - [#1034 Bump jakarta.persistence:jakarta.persistence-api from 3.0.0 to 3.2.0](https://github.com/instancio/instancio/pull/1034)
 - [#821 Bump org.junit-pioneer:junit-pioneer from 1.9.1 to 2.2.0](https://github.com/instancio/instancio/pull/821)
+- [#827 Bump ch.qos.logback:logback-classic from 1.3.6 to 1.4.12](https://github.com/instancio/instancio/pull/827)
 
 
 ## The following dependency version produces JPMS errors.
