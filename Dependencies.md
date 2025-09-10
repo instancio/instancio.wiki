@@ -2,10 +2,7 @@
 
 ## The following dependency versions require Java 17+ and are currently ignored until Instancio upgrades to Java 17.
 
-- [#1360 Bump org.hibernate.validator:hibernate-validator from 8.0.0.Final to 9.0.0.Final](https://github.com/instancio/instancio/pull/1360)
 - [#1034 Bump jakarta.persistence:jakarta.persistence-api from 3.0.0 to 3.2.0](https://github.com/instancio/instancio/pull/1034)
-- [#1427 Bump org.apache.groovy:groovy from 4.0.28 to 5.0.0](https://github.com/instancio/instancio/pull/1427)
-
 
 ## The following dependency version produces JPMS errors.
 
